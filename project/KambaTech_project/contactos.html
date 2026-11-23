@@ -21,7 +21,6 @@
             </a>
         </div>
 
-        <!-- NAVEGAÇÃO -->
         <div class="menu-navegacao">
             <ul>
                 <li><a href="index.html">Início</a></li>
@@ -32,7 +31,6 @@
         </div>
     </div>
 
-    <!-- CONTEÚDO PRINCIPAL -->
     <div class="conteudo-principal">
 
         <!-- APRESENTAÇÃO -->
@@ -116,7 +114,7 @@
         <div class="secao-contactos">
             <h2>Envia-nos uma mensagem</h2>
 
-            <p>
+            <p id="p">
                 Preenche os campos e descreve brevemente o problema
                 ou serviço de que precisas.
             </p>
@@ -125,37 +123,34 @@
 
                 <div class="campo-formulario">
                     <label for="nome">Nome completo</label>
-                    <input type="text" id="nome" name="nome"
-                           placeholder="Digite o teu nome completo" required>
+                    <input type="text" id="nome" name="nome" placeholder="Digite o teu nome completo" required>
                 </div>
 
                 <div class="campo-formulario">
                     <label for="email">E-mail</label>
-                    <input type="email" id="email" name="email"
-                           placeholder="Digite o teu e-mail" required>
+                    <input type="email" id="email" name="email" placeholder="Digite o teu e-mail" required>
                 </div>
 
                 <div class="campo-formulario">
                     <label for="assunto">Assunto</label>
-                    <input type="text" id="assunto" name="assunto"
-                           placeholder="Qual é o motivo do contacto?" required>
+                    <input type="text" id="assunto" name="assunto" placeholder="Qual é o motivo do contacto?" required>
                 </div>
 
                 <div class="campo-formulario">
                     <label for="mensagem">Mensagem</label>
-                    <textarea id="mensagem" name="mensagem" rows="6"
-                              placeholder="Descreve aqui o teu problema ou pedido de assistência"
-                              required></textarea>
+                    <textarea id="mensagem" name="mensagem" rows="6" placeholder="Descreve aqui o teu problema ou pedido de assistência" required></textarea>
                 </div>
 
-                <button type="submit" class="botao-principal">
+                <!-- <button type="submit" class="botao-principal" onclick="user()">
+                    Enviar Mensagem
+                </button> -->
+                <button type="button" class="botao-principal" onclick="user()">
                     Enviar Mensagem
                 </button>
 
             </form>
         </div>
 
-        <!-- CHAMADA FINAL -->
         <div class="secao-sobre">
             <div class="sobre-texto">
                 <h2>Conta connosco.</h2>
@@ -204,6 +199,7 @@
         </div>
     </div>
 
+    <script src="js/script.js"></script>
 </body>
 </html>
 

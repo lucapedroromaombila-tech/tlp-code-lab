@@ -5,18 +5,17 @@ const enviar = document.getElementById("enviar");
 const mensagem = document.getElementById("mensagem");
 const conversa = document.getElementById("conversa");
 
-// Abrir chat
+
 abrir.addEventListener("click", function () {
     janela.style.display = "block";
-    
+
 });
 
-// Fechar chat
 fechar.addEventListener("click", function () {
     janela.style.display = "none";
 });
 
-// Enviar mensagem
+
 enviar.addEventListener("click", function () {
 
     const texto = mensagem.value.trim();
@@ -29,7 +28,7 @@ enviar.addEventListener("click", function () {
 
     mensagem.value = "";
 
-    // A tua lógica de resposta começa aqui
+    // A lógica de resposta da IA começa aqui
     if(texto =='ola'){
         conversa.innerHTML += ` <p>oi tudo bem duran</p>`;
     }

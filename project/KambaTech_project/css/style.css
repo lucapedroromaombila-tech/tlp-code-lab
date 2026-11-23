@@ -160,9 +160,7 @@ a {
     transform: translateY(-2px);
 }
 
-.secao-servicos h2,
-.secao-sobre h2,
-.secao-contactos h2 {
+.secao-servicos h2, .secao-sobre h2, .secao-contactos h2 {
     color: #0e366a;
     font-size: 29px;
     margin-bottom: 12px;
@@ -306,9 +304,7 @@ a {
     font-weight: bold;
 }
 
-.campo-formulario input,
-.campo-formulario select,
-.campo-formulario textarea {
+.campo-formulario input,.campo-formulario select,.campo-formulario textarea {
     width: 100%;
     padding: 13px;
     border: 1px solid #c5d3e2;
@@ -319,9 +315,7 @@ a {
     color: #172334;
 }
 
-.campo-formulario input:focus,
-.campo-formulario select:focus,
-.campo-formulario textarea:focus {
+.campo-formulario input:focus,.campo-formulario select:focus,.campo-formulario textarea:focus {
     outline: none;
     border-color: #1689e8;
     box-shadow: 0 0 0 3px rgba(22, 137, 232, 0.12);
@@ -388,6 +382,8 @@ a {
     font-size: 14px;
     color: #b9cce0;
 }
+
+
 
 /* CHATBOT */
 
