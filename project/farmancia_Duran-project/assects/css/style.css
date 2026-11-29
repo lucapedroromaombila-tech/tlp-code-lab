@@ -7,9 +7,9 @@
 }
 
 body {
-    background-color: #f5f8f5;
+    background-color: #f8f7f2;
     font-family: Arial, sans-serif;
-    color: #333;
+    color: #292d3e;
 }
 
 .wrapper {
@@ -22,10 +22,16 @@ body {
     padding: 1.5rem;
 }
 
+
+
 header, footer {
-    background-color: #236b50;
+    background-color: #344e9a;
     color: white;
     text-align: center;
+}
+
+header {
+    border-bottom: 5px solid #f4a261;
 }
 
 header h1, footer h1 {
@@ -36,12 +42,10 @@ header p, footer p {
     margin-top: 8px;
 }
 
-header {
-    border-bottom: 3px solid #e9c85b;
-}
+
 
 .nav {
-    background-color: #eaf1ec;
+    background-color: #e8e5fa;
     order: 1;
 }
 
@@ -52,31 +56,34 @@ nav {
 }
 
 nav button {
-    padding: 10px 15px;
-    background-color: #39785a;
+    padding: 10px 16px;
+    background-color: #7566b5;
     color: white;
-    border-radius: 5px;
+    border-radius: 6px;
     cursor: pointer;
-    transition: 0.2s;
+    transition: 0.3s;
 }
 
 nav button:hover {
-    background-color: #285c43;
+    background-color: #51438e;
 }
+
+
 
 article {
     background-color: white;
     flex: 1;
+    order: 0;
     line-height: 1.6;
 }
 
 article h1, article h2 {
-    color: #236b50;
+    color: #344e9a;
     margin-bottom: 15px;
 }
 
 article h2 {
-    border-left: 3px solid #e9c85b;
+    border-left: 4px solid #f4a261;
     padding-left: 10px;
 }
 
@@ -92,29 +99,35 @@ article ul {
     padding-left: 25px;
 }
 
+article li {
+    margin-bottom: 7px;
+}
+
+
 .banner {
-    background-color: #eaf1ec;
+    background-color: #e8e5fa;
     display: flex;
     flex-wrap: wrap;
+    gap: 12px;
     justify-content: center;
     align-items: center;
-    gap: 12px;
+    text-align: center;
     order: 2;
+}
+
+.banner h2, .banner p {
+    flex: 1 0 100%;
+    color: #51438e;
 }
 
 .banner img {
     width: 110px;
     height: 100px;
     object-fit: cover;
-    border-radius: 6px;
+    border-radius: 8px;
+    border: 3px solid white;
 }
 
-footer {
-    order: 3;
-    border-top: 3px solid #e9c85b;
-}
-
-/* Formulários */
 
 form {
     display: flex;
@@ -123,36 +136,42 @@ form {
     max-width: 500px;
 }
 
+form label {
+    color: #344e9a;
+    font-weight: bold;
+}
+
 input, select, textarea {
     width: 100%;
     padding: 11px;
-    border: 1px solid #d1ddd4;
-    border-radius: 5px;
-    background-color: #fff;
+    border: 1px solid #d5d1e8;
+    border-radius: 6px;
+    background-color: #faf9ff;
     font-family: Arial, sans-serif;
 }
 
 input:focus, select:focus, textarea:focus {
-    outline: 1px solid #39785a;
+    outline: 2px solid #7566b5;
 }
 
 textarea {
     resize: vertical;
+    min-height: 100px;
 }
 
 form button {
-    padding: 11px;
-    background-color: #39785a;
-    color: white;
-    border-radius: 5px;
+    padding: 12px;
+    background-color: #f4a261;
+    color: #292d3e;
+    border-radius: 6px;
     cursor: pointer;
 }
 
 form button:hover {
-    background-color: #285c43;
+    background-color: #e98b43;
 }
 
-/* Tabelas */
+
 
 table {
     width: 100%;
@@ -162,28 +181,39 @@ table {
 }
 
 th, td {
-    padding: 11px;
-    border: 1px solid #d1ddd4;
+    padding: 12px;
+    border: 1px solid #d5d1e8;
 }
 
 th {
-    background-color: #eaf1ec;
-    color: #236b50;
+    background-color: #344e9a;
+    color: white;
 }
 
 tr:nth-child(even) {
-    background-color: #f5f8f5;
+    background-color: #f1effb;
+}
+
+tr:hover {
+    background-color: #e8e5fa;
 }
 
 caption {
     padding: 12px;
     font-weight: bold;
-    color: #236b50;
+    color: #51438e;
 }
 
-/* Ecrãs maiores */
+/* Rodapé */
+
+footer {
+    order: 3;
+    border-top: 5px solid #f4a261;
+}
+
 
 @media screen and (min-width: 1024px) {
+
     .wrapper {
         flex-direction: row;
         flex-wrap: wrap;

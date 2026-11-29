@@ -67,9 +67,7 @@ if (formularioAgendamento) {
             return;
         }
 
-        const confirmar = confirm(
-            "Deseja realmente confirmar o seu agendamento?"
-        );
+        const confirmar = confirm("Deseja realmente confirmar o seu agendamento?");
 
         if (!confirmar) {
             evento.preventDefault();
@@ -110,3 +108,38 @@ if (formularioReclamacao) {
 
 //  MENSAGEM NO CONSOLE
 console.log("Barbearia Duran: JavaScript carregado com sucesso!");
+
+const artigo = document.querySelector("article");
+const botoes = document.querySelectorAll("nav button");
+const formulario = document.querySelector("form");
+
+
+botoes.forEach((botao) => {
+    botao.addEventListener("click", () => {
+        artigo.querySelector("h1").textContent = botao.textContent;
+
+        artigo.querySelector("p").textContent =
+            `Bem-vindo à secção ${botao.textContent}!`;
+    });
+});
+
+
+formulario.addEventListener("submit", (evento) => {
+    evento.preventDefault();
+
+    alert("Formulário enviado com sucesso!");
+
+    formulario.reset();
+});
+
+
+function atualizarHora() {
+    const agora = new Date();
+
+    document.querySelector("footer h1").textContent =
+        agora.toLocaleString("pt-PT");
+}
+
+atualizarHora();
+
+setInterval(atualizarHora, 1000);
