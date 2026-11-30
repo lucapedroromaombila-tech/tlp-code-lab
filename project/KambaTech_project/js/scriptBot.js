@@ -35,5 +35,6 @@ enviar.addEventListener("click", function () {
     else if((texto=='ola bom dia' || texto=='ola boa tarde' || texto == 'ola boa noite') || (texto=='bom dia' || texto=='boa tarde' || texto == 'boa noite')){
         conversa.innerHTML += `<p>ola boa tarde em que posso o ajudar?</p>`
     }
+    
 
 });

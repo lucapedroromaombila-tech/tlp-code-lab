@@ -200,6 +200,7 @@ a {
     border-color: #4be4ff;
     box-shadow: 0 10px 22px rgba(22, 137, 232, 0.12);
     transform: translateY(-5px);
+    color: #ffffff;
 }
 
 .cartao-imagem {
@@ -238,6 +239,12 @@ a {
 .cartao-servico a {
     display: inline-block;
     margin-top: 16px;
+}
+.cartao-servico:hover h3{
+ color: rgb(249, 247, 244);
+}
+.cartao-servico:hover p{
+ color: rgb(200, 213, 214);
 }
 
 /* SOBRE NÓS */
