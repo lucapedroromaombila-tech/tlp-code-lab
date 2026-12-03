@@ -17,7 +17,8 @@ Repositório académico dedicado à disciplina de Técnicas de Linguagem de Prog
 - **MySQL** — gestão e consulta de bases de dados relacionais.
 
 ## Estrutura do repositório
-- `aulas/` — conteúdos e materiais escolares.
+- `Front-end/` — conteúdos e materiais escolares.
+- `Back-end/` — conteúdos e materiais escolares.
 - `project/` — exercícios, trabalhos e projetos práticos.
 
 ## Ambiente de desenvolvimento
