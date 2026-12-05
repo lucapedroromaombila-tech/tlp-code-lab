@@ -1,5 +1,4 @@
 
-// 1. ALERTA DE BOAS-VINDAS
 function alerta() {
     alert("Bem-vindo à Barbearia Duran! Estamos felizes por recebê-lo.");
 }
@@ -105,8 +104,6 @@ if (formularioReclamacao) {
     });
 }
 
-
-//  MENSAGEM NO CONSOLE
 console.log("Barbearia Duran: JavaScript carregado com sucesso!");
 
 const artigo = document.querySelector("article");

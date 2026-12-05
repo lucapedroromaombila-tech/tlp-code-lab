@@ -11,8 +11,13 @@
 
     <div class="wrapper">
         <header>
-            <h1>Farmácia Mbila</h1>
-            <p>Saúde, confiança e bem-estar.</p>
+            <a href="index.html">
+                <img src="assects/images/log/Logo Farmácia Mbila com Folhas e Cruz Médica-1.png" alt="">
+            </a>
+            <div>
+                <h1>Farmácia Mbila</h1>
+                <p>Saúde, confiança e bem-estar.</p>
+            </div>
         </header>
 
         <aside class="nav">
@@ -20,7 +25,6 @@
                 <a href="index.html"><button>Página Inicial</button></a>
                 <a href="pagProdutos.html"><button>Catálogo de Produtos</button></a>
                 <a href="pagEncomendas.html"><button>Fazer Encomenda</button></a>
-                <a href="pagContactos.html"><button>Contactos</button></a>
             </nav>
         </aside>
 
@@ -32,7 +36,7 @@
                 o formulário abaixo para solicitar a sua encomenda.
             </p>
 
-            <form method="post" action="api">
+            <form>
 
                 <label for="nome">Nome completo:</label>
                 <input type="text" id="nome" name="nome"
@@ -77,17 +81,23 @@
 
         <aside class="banner">
             <div><img src="assects/images/farmacia.jpg" alt="Produtos farmacêuticos"></div>
-            <div><img src="assects/images/farmacia.jpg" alt="Medicamentos"></div>
-            <div><img src="assects/images/farmacia.jpg" alt="Produtos de higiene"></div>
-            <div><img src="assects/images/farmacia.jpg" alt="Cuidados pessoais"></div>
+            <div><img src="assects/images/medicamentos.jpg" alt="Medicamentos"></div>
+            <div><img src="assects/images/higiene.jpg" alt="Produtos de higiene"></div>
+            <div><img src="assects/images/saude.jpg" alt="Cuidados de saúde"></div>
         </aside>
 
         <footer>
-            <h1>Farmácia Mbila</h1>
-            <p>Saúde e bem-estar ao seu alcance.</p>
-            <p>&copy; 2026 Farmácia Mbila. Todos os direitos reservados.</p>
+             <a href="index.html">
+                <img src="assects/images/log/Logo Farmácia Mbila com Folhas e Cruz Médica-1.png" alt="">
+            </a>
+            <div>
+                <h1>Farmácia Mbila</h1>
+                <p>Saúde, confiança e bem-estar.</p>
+            </div>
+            <p>&copy; <span id="ano"></span> Farmácia Mbila. Todos os direitos reservados.</p>
         </footer>
     </div>
 
+    <script src="assects/js/scrip.js"></script>
 </body>
 </html>

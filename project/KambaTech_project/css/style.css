@@ -202,6 +202,24 @@ a {
     transform: translateY(-5px);
     color: #ffffff;
 }
+/* CARTAO SERVISO DO INDEX*/
+.cartao-servico1 {
+    flex: 1 1 300px;
+    padding: 25px;
+    background-color: #ffffff;
+    border: 1px solid #dce5ef;
+    border-radius: 12px;
+    box-shadow: 0 5px 16px rgba(7, 27, 53, 0.05);
+    transition: 0.3s;
+}
+
+.cartao-servico1:hover {
+    background-color: #023056;
+    border-color: #4be4ff;
+    box-shadow: 0 10px 22px rgba(22, 137, 232, 0.12);
+    transform: translateY(-5px);
+    color: #ffffff;
+}
 
 .cartao-imagem {
     width: 100%;
@@ -225,18 +243,18 @@ a {
     object-fit: contain;
 }
 
-.cartao-servico h3 {
+.cartao-servico h3 , .cartao-servico1 h3 {
     color: #0b4d88;
     font-size: 20px;
     margin-bottom: 12px;
 }
 
-.cartao-servico p {
+.cartao-servico p , .cartao-servico1 p{
     color: #000000;
     font-size: 15px;
 }
 
-.cartao-servico a {
+.cartao-servico a , .cartao-servico1 a{
     display: inline-block;
     margin-top: 16px;
 }
@@ -244,6 +262,12 @@ a {
  color: rgb(249, 247, 244);
 }
 .cartao-servico:hover p{
+ color: rgb(200, 213, 214);
+}
+.cartao-servico,.cartao-servico1:hover h3{
+ color: rgb(249, 247, 244);
+}
+.cartao-servico , .cartao-servico1:hover p{
  color: rgb(200, 213, 214);
 }
 

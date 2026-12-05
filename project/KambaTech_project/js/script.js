@@ -37,5 +37,4 @@ document.getElementById("formulario-contacto").addEventListener("submit", functi
     p.innerHTML ='enviaremos uma resposta para o ' + dados_user[1] + '📥'
     p.style.color = "red";
 
-
 });
