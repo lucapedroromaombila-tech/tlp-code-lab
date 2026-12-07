@@ -14,27 +14,27 @@
 <body>
 
     <!-- CABEÇALHO -->
-    <div class="cabecalho-site" id="cabecalho-site">
+    <header class="cabecalho-site" id="cabecalho-site">
         <div class="container-logo">
             <a href="index.html">
                 <img src="images/log/Logotipo.png" alt="Logótipo KambaTech">
             </a>
         </div>
 
-        <div class="menu-navegacao">
+        <nav class="menu-navegacao">
             <ul>
                 <li><a href="index.html">Início</a></li>
                 <li><a href="servicos.html">Serviços</a></li>
                 <li><a href="sobre.html">Sobre Nós</a></li>
                 <li><a href="contactos.html">Contactos</a></li>
             </ul>
-        </div>
-    </div>
+        </nav>
+    </header>
 
-    <div class="conteudo-principal">
+    <main class="conteudo-principal">
 
         <!-- APRESENTAÇÃO -->
-        <div class="apresentacao">
+        <section class="apresentacao">
             <div class="apresentacao-texto">
                 <span class="etiqueta">CONTACTOS</span>
 
@@ -54,10 +54,10 @@
             <div class="apresentacao-imagem">
                 <img src="images/content/pexels-oktay-koseoglu-42034955-36040448.jpg" alt="Equipamentos informáticos utilizados para assistência técnica">
             </div>
-        </div>
+        </section>
 
         <!-- INFORMAÇÕES DE CONTACTO -->
-        <div class="secao-servicos">
+        <section class="secao-servicos">
             <h2>Os nossos contactos</h2>
 
             <p class="descricao-secao">
@@ -65,60 +65,71 @@
             </p>
 
             <div class="lista-servicos">
-
-                <div class="cartao-servico">
-                    <img src="images/icon/phone-call.png">
+                
+                <article class="cartao-servico">
+                    <img src="images/icon/phone-call.png" alt="Ícone de telefone">
                     <h3>Telefone</h3>
-                    <p>
-                        [...]
-                    </p>
-                </div>
+                    <address>
+                        <p>
+                            <a href="tel:+244952850762">+244 952 850 762</a>
+                        </p>
+                        <p>
+                            <a href="tel:+244921110733">+244 921 110 733</a>
+                        </p>
+                    </address>
+                </article>
 
-                <div class="cartao-servico">
-                    <img src="images/icon/whatsapp-circle(1).png">
+                <article class="cartao-servico">
+                    <img src="images/icon/whatsapp-circle(1).png" alt="Ícone do WhatsApp">
                     <h3>WhatsApp</h3>
-                    <p>
-                        [...]
-                    </p>
-                </div>
+                    <address>
+                        <p>
+                            <a href="https://wa.me/244952850762" target="_blank" rel="noopener noreferrer">+244 952 850 762</a>
+                        </p>
+                    </address>
+                </article>
 
-                <div class="cartao-servico">
-                    <img src="images/icon/circle-envelope.png">
+                <article class="cartao-servico">
+                    <img src="images/icon/circle-envelope.png" alt="Ícone de e-mail">
                     <h3>E-mail</h3>
-                    <p>
-                        [...]
-                    </p>
-                </div>
+                    <address>
+                        <p>
+                            <a href="mailto:KambaTech@gmail.com">KambaTech@gmail.com</a>
+                        </p>
+                    </address>
+                </article>
 
-                <div class="cartao-servico">
-                    <img src="images/icon/github.png">
+                <article class="cartao-servico">
+                    <img src="images/icon/github.png" alt="Ícone do GitHub">
                     <h3>GitHub</h3>
                     <p>
-                        [...]
+                        <a href="https://github.com/lucapedroromaombila-tech/tlp-code-lab/tree/master/project/KambaTech_project" target="_blank" rel="noopener noreferrer">Repositório KambaTech no GitHub</a>
                     </p>
-                </div>
+                </article>
 
-                <div class="cartao-servico">
-                    <img src="images/icon/land-layer-location(1).png">
+                <article class="cartao-servico">
+                    <img src="images/icon/land-layer-location(1).png" alt="Ícone de localização">
                     <h3>Localização</h3>
-                    <p>
-                        [...]
-                    </p>
-                </div>
+                    <address>
+                        <p>
+                            Benfica, Luanda, Angola
+                        </p>
+                    </address>
+                </article>
 
-                <div class="cartao-servico">
-                    <img src="images/icon/pending.png">
+                <article class="cartao-servico">
+                    <img src="images/icon/pending.png" alt="Ícone de horário de atendimento">
                     <h3>Horário de atendimento</h3>
                     <p>
-                        [...]
+                        24h, 7 dias, todo o ano
                     </p>
-                </div>
+                </article>
 
             </div>
-        </div>
+        </section>
 
         <!-- FORMULÁRIO DE CONTACTO -->
-        <div class="secao-contactos">
+        <section class="secao-contactos">
             <h2>Envia-nos uma mensagem</h2>
 
             <p id="p">
@@ -156,9 +167,9 @@
                 </button> -->
 
             </form>
-        </div>
+        </section>
 
-        <div class="secao-sobre">
+        <section class="secao-sobre">
             <div class="sobre-texto">
                 <h2>Conta connosco.</h2>
 
@@ -181,12 +192,12 @@
             <div class="apresentacao-imagem">
                 <img src="images/content/pexels-dkomov-34803990.jpg" alt="Equipamentos informáticos utilizados para assistência técnica">
             </div>
-        </div>
+        </section>
 
-    </div>
+    </main>
 
     <!-- RODAPÉ -->
-    <div class="rodape-site">
+    <footer class="rodape-site">
         <div class="container-logo">
             <a href="index.html">
                 <img src="images/log/Logotipo.png"
@@ -196,21 +207,20 @@
 
         <h2>Tecnologia ao teu alcance.</h2>
 
-        <div class="rodape-links">
+        <nav class="rodape-links">
             <ul>
                 <li><a href="index.html">Início</a></li>
                 <li><a href="servicos.html">Serviços</a></li>
                 <li><a href="sobre.html">Sobre Nós</a></li>
                 <li><a href="contactos.html">Contactos</a></li>
             </ul>
-        </div>
+        </nav>
 
         <div class="rodape-base">
             <p>&copy; 2026 KambaTech. Projeto escolar de TLP.</p>
         </div>
-    </div>
+    </footer>
 
     <script src="js/script.js"></script>
 </body>
 </html>
-
